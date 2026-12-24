@@ -26,6 +26,11 @@ Máy cần card đồ hoạ chạy OpenGL 3.3, gần như máy nào từ 2012 v�
 
 Hai mục "Source code" ở cuối mỗi bản phát hành do GitHub tự thêm, bên trong chỉ có trang giới thiệu này.
 
+## Gói mở rộng
+
+Nghề Kỹ sư AI / ML có sẵn trong bản cài, tới tận ngã rẽ. Từ đó mỗi hướng là một gói nhỏ: Nghiên cứu mô hình, MLOps, AI ứng dụng, có chương mới, người mới, giọng nói và cách làm việc riêng. Chọn hướng trên *Lộ trình*, hoặc bấm tải ở Tab, *Gói mở rộng*; game tự tải và kiểm tra, không phải tải tay.
+Gói nằm trong thư mục `goi`, cạnh các ô lưu. Xoá gói thì ô lưu vẫn còn.
+
 ## Ô lưu nằm ở đâu
 
 | Máy | Thư mục |
