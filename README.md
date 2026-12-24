@@ -26,7 +26,7 @@ Cảnh báo xuất hiện vì game chưa có chữ ký trả phí. Muốn kiểm
 
 Dữ liệu của game là các tệp rời, nên trình tải nhiều luồng nào cũng dùng được:
 
-1. Tải file game và các tệp `nha-*.wasm`, `ai-*.wasm` ở cùng trang. `nc-*`, `ops-*`, `app-*` là ba hướng rẽ, cần thì lấy.
+1. Tải file game và các tệp `nha-*.wasm`, `ai-*.wasm` ở cùng trang. `nc-*`, `ops-*`, `app-*` là ba hướng rẽ, `park-*` là công viên để đi dạo, cần thì lấy.
 2. Để tất cả chung một thư mục rồi mở game. Đủ tệp là vào nhà ngay, không cần mạng.
 
 Đang trong game thì mở Tab, *Gói tải về*: có nút chép link những tệp còn thiếu, kéo tệp vào cửa sổ game cũng được. macOS nên dùng cách này, vì máy hay chuyển app mới tải sang chỗ khác khi mở.
