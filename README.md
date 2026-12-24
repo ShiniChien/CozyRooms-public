@@ -11,25 +11,41 @@ Làm việc, họp, nấu ăn, trồng cây, nuôi thú, tập tành, tự chế
 
 ## Tải về và chơi
 
-**[Tải bản mới nhất](../../releases/latest)**, chọn file cho máy mình, giải nén ra một thư mục rồi mở game. Không cần cài, không cần tài khoản.
+**[Tải bản mới nhất](../../releases/latest)**, chọn một file cho máy mình rồi mở. Không cần cài, không cần tài khoản.
 
-| Máy | File nén | Mở |
+| Máy | File | Mở |
 |---|---|---|
-| Windows 10, 11 | `…-windows-x64.zip` | `Cozy Rooms.exe`. Windows cảnh báo thì chọn *More info*, *Run anyway* |
-| Ubuntu 22.04 trở lên | `…-ubuntu-x64.tar.gz` | `cozy-rooms`, hoặc `./cozy-rooms` trong Terminal |
-| macOS 11 trở lên | `…-macos-universal.zip` | `Cozy Rooms`. Lần đầu bị chặn thì vào System Settings, Privacy & Security, bấm *Open Anyway* |
+| Windows 10, 11 | `…-windows-x64.exe` | Bấm đúp. Windows cảnh báo thì chọn *More info*, *Run anyway* |
+| Ubuntu 22.04 trở lên | `…-ubuntu-x64.tar.gz` | Giải nén, mở `cozy-rooms`, hoặc `./cozy-rooms` trong Terminal |
+| macOS 11 trở lên | `…-macos-universal.zip` | Giải nén, mở `Cozy Rooms`. Lần đầu bị chặn thì vào System Settings, Privacy & Security, bấm *Open Anyway* |
 
+Lần đầu mở, game tự tải khoảng 114 MB dữ liệu, bốn tệp cùng lúc, đứt mạng thì tải tiếp chỗ đang dở.
 Cảnh báo xuất hiện vì game chưa có chữ ký trả phí. Muốn kiểm tra file tải về có nguyên vẹn không thì so với `SHA256SUMS.txt` ở cùng trang.
 
-Ai muốn có biểu tượng trong menu và nút gỡ cài đặt thì dùng bộ cài: `-setup.exe`, `.deb` hoặc `.dmg`.
+### Tải bằng trình tải riêng
+
+Dữ liệu của game là các tệp rời, nên trình tải nhiều luồng nào cũng dùng được:
+
+1. Tải file game và các tệp `nha-*.wasm`, `ai-*.wasm` ở cùng trang. `nc-*`, `ops-*`, `app-*` là ba hướng rẽ, cần thì lấy.
+2. Để tất cả chung một thư mục rồi mở game. Đủ tệp là vào nhà ngay, không cần mạng.
+
+Đang trong game thì mở Tab, *Gói tải về*: có nút chép link những tệp còn thiếu, kéo tệp vào cửa sổ game cũng được. macOS nên dùng cách này, vì máy hay chuyển app mới tải sang chỗ khác khi mở.
+
 Máy cần card đồ hoạ chạy OpenGL 3.3, gần như máy nào từ 2012 về sau cũng có. Card tích hợp chơi được, game tự chọn mức đồ hoạ.
 
 Hai mục "Source code" ở cuối mỗi bản phát hành do GitHub tự thêm, bên trong chỉ có trang giới thiệu này.
 
-## Gói mở rộng
+## Gói tải về
 
-Nghề Kỹ sư AI / ML có sẵn trong bản cài, tới tận ngã rẽ. Từ đó mỗi hướng là một gói nhỏ: Nghiên cứu mô hình, MLOps, AI ứng dụng, có chương mới, người mới, giọng nói và cách làm việc riêng. Chọn hướng trên *Lộ trình*, hoặc bấm tải ở Tab, *Gói mở rộng*; game tự tải và kiểm tra, không phải tải tay.
-Gói nằm trong thư mục `goi`, cạnh các ô lưu. Xoá gói thì ô lưu vẫn còn.
+Trong game, Tab, *Gói tải về*: xem gói nào có rồi, từng tệp đang tới đâu, tạm dừng, tải tiếp, xoá cho nhẹ máy, kiểm tra tệp có hỏng không.
+
+| Gói | Có gì |
+|---|---|
+| Căn hộ | Ánh sáng, tiếng động, giọng nói, ảnh. Luôn cần |
+| Kỹ sư AI / ML | Nghề đầu tiên, tới tận ngã rẽ |
+| Nghiên cứu mô hình, MLOps, Kỹ sư AI ứng dụng | Ba hướng sau ngã rẽ, mỗi hướng một gói 2 tới 3 MB |
+
+Game giữ gói trong thư mục `goi`, cạnh các ô lưu. Xoá gói thì ô lưu vẫn còn.
 
 ## Ô lưu nằm ở đâu
 
@@ -39,7 +55,7 @@ Gói nằm trong thư mục `goi`, cạnh các ô lưu. Xoá gói thì ô lưu v
 | Ubuntu | `~/.local/share/cozy-rooms` |
 | macOS | `~/Library/Application Support/CozyRooms` |
 
-Lên bản mới thì thay thư mục game cũ, ô lưu giữ nguyên. Muốn chuyển máy thì chép thư mục trên sang.
+Lên bản mới thì thay file game, ô lưu và các gói giữ nguyên. Muốn chuyển máy thì chép thư mục trên sang.
 
 ## Phím chính
 
