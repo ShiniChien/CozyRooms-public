@@ -55,7 +55,7 @@ Game giữ gói trong thư mục `goi`, cạnh các ô lưu. Xoá gói thì ô l
 | Ubuntu | `~/.local/share/cozy-rooms` |
 | macOS | `~/Library/Application Support/CozyRooms` |
 
-Lên bản mới thì thay file game, ô lưu và các gói giữ nguyên. Muốn chuyển máy thì chép thư mục trên sang.
+Có bản mới thì màn chọn nhà hiện một nút dẫn tới trang tải. Lên bản mới thì thay file game, ô lưu và các gói giữ nguyên. Muốn chuyển máy thì chép thư mục trên sang.
 
 ## Phím chính
 
