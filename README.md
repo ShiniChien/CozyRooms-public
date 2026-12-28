@@ -16,8 +16,8 @@ Làm việc, họp, nấu ăn, trồng cây, nuôi thú, tập tành, tự chế
 | Máy | File | Mở |
 |---|---|---|
 | Windows 10, 11 | `…-windows-x64.exe` | Bấm đúp. Windows cảnh báo thì chọn *More info*, *Run anyway* |
-| Ubuntu 22.04 trở lên | `…-ubuntu-x64.tar.gz` | Giải nén, mở `cozy-rooms`, hoặc `./cozy-rooms` trong Terminal |
-| macOS 11 trở lên | `…-macos-universal.zip` | Giải nén, mở `Cozy Rooms`. Lần đầu bị chặn thì vào System Settings, Privacy & Security, bấm *Open Anyway* |
+| Ubuntu 22.04 trở lên | [bản 0.1.13](https://github.com/ShiniChien/CozyRooms-public/releases/tag/v0.1.13) | Bản mới cho Ubuntu tạm nghỉ, sẽ quay lại sau. Giải nén, mở `cozy-rooms`, hoặc `./cozy-rooms` trong Terminal |
+| macOS 11 trở lên | [bản 0.1.13](https://github.com/ShiniChien/CozyRooms-public/releases/tag/v0.1.13) | Bản mới cho Mac tạm nghỉ, sẽ quay lại sau. Giải nén, mở `Cozy Rooms`. Lần đầu bị chặn thì vào System Settings, Privacy & Security, bấm *Open Anyway* |
 
 Lần đầu mở, game tự tải khoảng 114 MB dữ liệu, bốn tệp cùng lúc, đứt mạng thì tải tiếp chỗ đang dở.
 Cảnh báo xuất hiện vì game chưa có chữ ký trả phí. Muốn kiểm tra file tải về có nguyên vẹn không thì so với `SHA256SUMS.txt` ở cùng trang.
