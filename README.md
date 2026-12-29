@@ -100,4 +100,6 @@ Phim trên ti vi của Blender Foundation (studio.blender.org), giấy phép CC 
 
 Băng game trong app Cartridges là của cộng đồng [WASM-4](https://wasm4.org) (mặc định CC BY-NC-SA 4.0), tên tác giả hiện trên từng băng. Phông chữ của máy lấy từ WASM-4 (ISC).
 
+Nhạc trong Nightingale Theatre: chín bản thu thật từ 1907 tới 1923 (Enrico Caruso, Nellie Melba, King Oliver…), lấy từ bộ [Public-Domain-Music](https://huggingface.co/datasets/SoundSafari/Public-Domain-Music), CC0. Hai bài *Tiger Rag* và *Kitten on the Keys* có thể vẫn còn quyền tác giả ở châu Âu.
+
 Tiếng động ghi âm thật: [BigSoundBank](https://bigsoundbank.com) của Joseph Sardin và bộ *100 CC0 SFX* trên [OpenGameArt](https://opengameart.org), đều CC0.
