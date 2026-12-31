@@ -18,7 +18,7 @@ Bấm **M** là đi xe buýt ra phố. Có năm nghề để chọn, mỗi ngh�
 | Máy | File | Mở |
 |---|---|---|
 | Windows 10, 11 | `…-windows-x64.exe` | Bấm đúp. Windows cảnh báo thì chọn *More info*, *Run anyway* |
-| Ubuntu 22.04 trở lên | [bản 0.1.25](https://github.com/ShiniChien/CozyRooms-public/releases/tag/v0.1.25) | Tệp `…-ubuntu-x64.tar.gz`. Giải nén, mở `cozy-rooms`, hoặc `./cozy-rooms` trong Terminal |
+| Ubuntu 22.04 trở lên | [bản 0.1.26](https://github.com/ShiniChien/CozyRooms-public/releases/tag/v0.1.26) | Tệp `…-ubuntu-x64.tar.gz`. Giải nén, mở `cozy-rooms`, hoặc `./cozy-rooms` trong Terminal |
 | macOS 11 trở lên | [bản 0.1.13](https://github.com/ShiniChien/CozyRooms-public/releases/tag/v0.1.13) | Bản mới cho Mac tạm nghỉ, sẽ quay lại sau. Giải nén, mở `Cozy Rooms`. Lần đầu bị chặn thì vào System Settings, Privacy & Security, bấm *Open Anyway* |
 
 Lần đầu mở, game tự tải phần căn hộ, khoảng 58 MB, xong là vào nhà. Phần của nghề bạn chọn tải tiếp trong lúc chơi, từ 18 tới 62 MB tuỳ nghề. Đứt mạng thì tải tiếp chỗ đang dở.
